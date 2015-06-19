@@ -30,3 +30,7 @@ The OpenHAB server type supports both versions 1 and 2 of OpenHAB.  First, you w
     }
 
 Each frame represents one "widget" which is a set of buttons. The frame label is used on the widget configuration screen to select the button set to use.  The "images" frame is a unique frame used to provide images to the buttons. This is not a selectable widget, but instead provides images for items that have the same label as a specific image.
+
+The server URL you would add in this instance for a sitemap named "widgets" would be
+    
+    http://<server>:<port>/rest/sitemaps/widgets
